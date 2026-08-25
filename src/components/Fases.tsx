@@ -145,7 +145,7 @@ function Shell({
         {onNext && next ? (
           <button
             onClick={onNext}
-            className="group flex items-center gap-2 rounded-lg bg-amber px-5 py-2.5 font-display text-sm font-bold text-base transition-all duration-200 hover:bg-ambersoft active:scale-95 cursor-pointer"
+            className="group flex items-center gap-2 rounded-lg bg-amber px-5 py-2.5 font-display text-sm font-bold text-night transition-all duration-200 hover:bg-ambersoft active:scale-95 cursor-pointer"
           >
             Siguiente: {next.corto}
             <IconArrowR className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />

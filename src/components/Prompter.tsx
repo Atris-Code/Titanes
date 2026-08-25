@@ -143,7 +143,7 @@ export default function Prompter({
             onClick={() => setLine((l) => Math.min(l + 1, fase.prompter.length - 1))}
             disabled={line === fase.prompter.length - 1}
             aria-label="Frase siguiente"
-            className="grid h-11 w-11 place-items-center rounded-lg bg-amber text-base transition-all hover:bg-ambersoft disabled:opacity-30 disabled:pointer-events-none active:scale-90 cursor-pointer"
+            className="grid h-11 w-11 place-items-center rounded-lg bg-amber text-night transition-all hover:bg-ambersoft disabled:opacity-30 disabled:pointer-events-none active:scale-90 cursor-pointer"
           >
             <IconArrowR />
           </button>

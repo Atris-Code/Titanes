@@ -29,14 +29,14 @@ export default function Header({
   const idx = FASES.findIndex((f) => f.id === fase);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-ridge/70 bg-base/85 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-ridge/70 bg-night/85 backdrop-blur-md">
       <div className="mx-auto flex max-w-[1400px] items-center gap-3 px-4 py-3 sm:px-6">
         {/* Marca */}
         <div className="flex min-w-0 items-center gap-3">
           <div className="relative grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-amber/40 bg-amber/10 text-amber">
             <IconPhone className="h-5 w-5" />
             {running && (
-              <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-base bg-coral animate-blink" />
+              <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-night bg-coral animate-blink" />
             )}
           </div>
           <div className="min-w-0 leading-tight">
@@ -122,7 +122,7 @@ export default function Header({
           </button>
           <button
             onClick={onOpenPrompter}
-            className="hidden items-center gap-2 rounded-lg bg-amber px-4 py-2 font-display text-sm font-bold text-base shadow-[0_8px_24px_-8px_rgba(242,179,61,0.6)] transition-all duration-200 hover:bg-ambersoft active:scale-95 md:flex cursor-pointer"
+            className="hidden items-center gap-2 rounded-lg bg-amber px-4 py-2 font-display text-sm font-bold text-night shadow-[0_8px_24px_-8px_rgba(242,179,61,0.6)] transition-all duration-200 hover:bg-ambersoft active:scale-95 md:flex cursor-pointer"
           >
             <IconPrompter className="h-4 w-4" />
             Modo llamada
